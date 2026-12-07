@@ -1,9 +1,9 @@
 {
   "id": "./",
-  "name": "SIMKA Plus - MIM Plus Leksono",
-  "short_name": "SIMKA Plus",
+  "name": "E-Finance Plus",
+  "short_name": "E-Finance Plus",
   "lang": "id",
-  "description": "Pintasan aplikasi keuangan MIM Plus Leksono",
+  "description": "Electronic Financial Management Information System of MIM Plus Leksono",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

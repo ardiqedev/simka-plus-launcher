@@ -1,4 +1,4 @@
-SIMKA PLUS - LAUNCHER PWA
+E-FINANCE PLUS - LAUNCHER PWA
 
 1. Isi deploymentUrl di config.js dengan URL Apps Script aktif /exec.
 2. Upload ISI folder ini ke repository GitHub baru (tidak perlu upload proyek Finance).

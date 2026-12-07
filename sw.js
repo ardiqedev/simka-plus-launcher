@@ -1,5 +1,5 @@
 // Naikkan versi setiap kali file tampilan berubah.
-const CACHE='simka-launcher-v1';
+const CACHE='simka-launcher-v2';
 const ROOT=new URL('./',self.location.href).href;
 const FILES=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icons/logo.webp','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(file=>new URL(file,ROOT).href))));});
